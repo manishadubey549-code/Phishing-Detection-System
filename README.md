@@ -235,6 +235,6 @@ Final Wrap-Up
 
 ## 🤝 Connect
 
-Made with 💻 by Dev Pandey.
+Made with 💻 by Manisha Dubey.
 
 > Feel free to fork ⭐ and contribute to the project
